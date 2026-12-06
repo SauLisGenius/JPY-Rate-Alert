@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T16:22:26.284251+08:00",
+  "fetchedAt": "2026-12-07T01:18:56.278872+08:00",
   "source": "https://www.findrate.tw/JPY/",
   "banks": [
     {
@@ -48,12 +48,21 @@
       "feeNote": "每筆NT$100"
     },
     {
+      "name": "渣打銀行",
+      "cashBuy": 0.2013,
+      "cashSell": 0.2085,
+      "spotBuy": 0.2028,
+      "spotSell": 0.207,
+      "updateTime": "00:56",
+      "feeNote": "每筆NT$500"
+    },
+    {
       "name": "匯豐銀行",
       "cashBuy": 0.19947,
       "cashSell": 0.21091,
       "spotBuy": 0.20347,
       "spotSell": 0.20691,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "台幣總額之0.5%"
     },
     {
@@ -62,44 +71,8 @@
       "cashSell": 0.2087,
       "spotBuy": 0.203,
       "spotSell": 0.207,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "每筆NT$100,非本行每筆$200"
-    },
-    {
-      "name": "渣打銀行",
-      "cashBuy": 0.2013,
-      "cashSell": 0.2085,
-      "spotBuy": 0.2028,
-      "spotSell": 0.207,
-      "updateTime": "16:00",
-      "feeNote": "每筆NT$500"
-    },
-    {
-      "name": "盤谷銀行",
-      "cashBuy": null,
-      "cashSell": null,
-      "spotBuy": 0.2034,
-      "spotSell": 0.2074,
-      "updateTime": "16:00",
-      "feeNote": "免手續費"
-    },
-    {
-      "name": "陽信銀行",
-      "cashBuy": 0.1976,
-      "cashSell": 0.2086,
-      "spotBuy": 0.2031,
-      "spotSell": 0.2071,
-      "updateTime": "16:00",
-      "feeNote": "每筆NT$100"
-    },
-    {
-      "name": "彰化銀行",
-      "cashBuy": 0.2006,
-      "cashSell": 0.2086,
-      "spotBuy": 0.2031,
-      "spotSell": 0.2071,
-      "updateTime": "16:00",
-      "feeNote": "結購外幣現鈔免收"
     },
     {
       "name": "遠東商銀",
@@ -107,26 +80,26 @@
       "cashSell": 0.2089,
       "spotBuy": 0.2041,
       "spotSell": 0.2057,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "總額1%,最低100"
     },
     {
-      "name": "國泰世華",
-      "cashBuy": 0.1989,
-      "cashSell": 0.2099,
-      "spotBuy": 0.2029,
-      "spotSell": 0.2079,
-      "updateTime": "16:00",
-      "feeNote": "每筆NT$200"
+      "name": "盤谷銀行",
+      "cashBuy": null,
+      "cashSell": null,
+      "spotBuy": 0.2034,
+      "spotSell": 0.2074,
+      "updateTime": "00:56",
+      "feeNote": "免手續費"
     },
     {
-      "name": "聯邦銀行",
-      "cashBuy": 0.2016,
-      "cashSell": 0.2096,
+      "name": "彰化銀行",
+      "cashBuy": 0.2006,
+      "cashSell": 0.2086,
       "spotBuy": 0.2031,
-      "spotSell": 0.2081,
-      "updateTime": "16:00",
-      "feeNote": "台幣總額0.7%,最低NT$100"
+      "spotSell": 0.2071,
+      "updateTime": "00:56",
+      "feeNote": "結購外幣現鈔免收"
     },
     {
       "name": "兆豐銀行",
@@ -134,17 +107,8 @@
       "cashSell": 0.209,
       "spotBuy": 0.2035,
       "spotSell": 0.2076,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "免手續費"
-    },
-    {
-      "name": "永豐銀行",
-      "cashBuy": 0.2005,
-      "cashSell": 0.2087,
-      "spotBuy": 0.2035,
-      "spotSell": 0.2072,
-      "updateTime": "16:00",
-      "feeNote": "每筆NT$100"
     },
     {
       "name": "元大銀行",
@@ -152,8 +116,26 @@
       "cashSell": 0.209,
       "spotBuy": 0.2036,
       "spotSell": 0.2068,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "每筆NT$100"
+    },
+    {
+      "name": "陽信銀行",
+      "cashBuy": 0.1976,
+      "cashSell": 0.2086,
+      "spotBuy": 0.2031,
+      "spotSell": 0.2071,
+      "updateTime": "00:56",
+      "feeNote": "每筆NT$100"
+    },
+    {
+      "name": "聯邦銀行",
+      "cashBuy": 0.2016,
+      "cashSell": 0.2096,
+      "spotBuy": 0.2031,
+      "spotSell": 0.2081,
+      "updateTime": "00:56",
+      "feeNote": "台幣總額0.7%,最低NT$100"
     },
     {
       "name": "星展銀行",
@@ -161,17 +143,26 @@
       "cashSell": 0.209,
       "spotBuy": 0.2031,
       "spotSell": 0.2077,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "總額1%,最低NT$100"
     },
     {
-      "name": "瑞興銀行",
-      "cashBuy": 0.2006,
-      "cashSell": 0.2096,
-      "spotBuy": 0.2026,
-      "spotSell": 0.2076,
-      "updateTime": "16:00",
+      "name": "永豐銀行",
+      "cashBuy": 0.2005,
+      "cashSell": 0.2087,
+      "spotBuy": 0.2035,
+      "spotSell": 0.2072,
+      "updateTime": "00:56",
       "feeNote": "每筆NT$100"
+    },
+    {
+      "name": "國泰世華",
+      "cashBuy": 0.1989,
+      "cashSell": 0.2099,
+      "spotBuy": 0.2029,
+      "spotSell": 0.2079,
+      "updateTime": "00:56",
+      "feeNote": "每筆NT$200"
     },
     {
       "name": "凱基銀行",
@@ -179,26 +170,17 @@
       "cashSell": 0.2087,
       "spotBuy": 0.2032,
       "spotSell": 0.2072,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "台幣總額之1%"
     },
     {
-      "name": "土地銀行",
-      "cashBuy": 0.1976,
-      "cashSell": 0.2093,
-      "spotBuy": 0.203,
-      "spotSell": 0.2081,
-      "updateTime": "16:00",
+      "name": "郵局",
+      "cashBuy": 0.1955,
+      "cashSell": 0.2092,
+      "spotBuy": null,
+      "spotSell": null,
+      "updateTime": "00:56",
       "feeNote": "免手續費"
-    },
-    {
-      "name": "高雄銀行",
-      "cashBuy": 0.2016,
-      "cashSell": 0.2086,
-      "spotBuy": 0.2031,
-      "spotSell": 0.2071,
-      "updateTime": "16:00",
-      "feeNote": "每筆NT$100"
     },
     {
       "name": "富邦銀行",
@@ -206,8 +188,17 @@
       "cashSell": 0.2108,
       "spotBuy": 0.2031,
       "spotSell": 0.2081,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "總額0.135%,最低NT$100（J卡8折優惠）"
+    },
+    {
+      "name": "土地銀行",
+      "cashBuy": 0.1976,
+      "cashSell": 0.2093,
+      "spotBuy": 0.203,
+      "spotSell": 0.2081,
+      "updateTime": "00:56",
+      "feeNote": "免手續費"
     },
     {
       "name": "台中銀行",
@@ -215,17 +206,26 @@
       "cashSell": 0.209,
       "spotBuy": 0.2034,
       "spotSell": 0.2074,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "每筆NT$100"
     },
     {
-      "name": "台新銀行",
-      "cashBuy": 0.2015,
-      "cashSell": 0.2095,
-      "spotBuy": 0.2035,
-      "spotSell": 0.207,
-      "updateTime": "16:00",
-      "feeNote": "有賬戶免手續費"
+      "name": "高雄銀行",
+      "cashBuy": 0.2016,
+      "cashSell": 0.2086,
+      "spotBuy": 0.2031,
+      "spotSell": 0.2071,
+      "updateTime": "00:56",
+      "feeNote": "每筆NT$100"
+    },
+    {
+      "name": "瑞興銀行",
+      "cashBuy": 0.2006,
+      "cashSell": 0.2096,
+      "spotBuy": 0.2026,
+      "spotSell": 0.2076,
+      "updateTime": "00:56",
+      "feeNote": "每筆NT$100"
     },
     {
       "name": "板信銀行",
@@ -233,7 +233,7 @@
       "cashSell": 0.2089,
       "spotBuy": 0.203,
       "spotSell": 0.207,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "台幣總額0.5%,最低NT$100"
     },
     {
@@ -242,44 +242,17 @@
       "cashSell": 0.2088,
       "spotBuy": 0.2032,
       "spotSell": 0.2072,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "每筆NT$100"
     },
     {
-      "name": "台新Richart",
-      "cashBuy": null,
-      "cashSell": null,
-      "spotBuy": 0.2042,
-      "spotSell": 0.2063,
-      "updateTime": "16:00",
-      "feeNote": "每筆NT$100"
-    },
-    {
-      "name": "臺灣企銀",
-      "cashBuy": 0.201,
-      "cashSell": 0.209,
-      "spotBuy": 0.203,
-      "spotSell": 0.207,
-      "updateTime": "16:00",
-      "feeNote": "總額0.7%,最低NT$100"
-    },
-    {
-      "name": "郵局",
-      "cashBuy": 0.1955,
-      "cashSell": 0.2092,
-      "spotBuy": null,
-      "spotSell": null,
-      "updateTime": "16:00",
-      "feeNote": "免手續費"
-    },
-    {
-      "name": "玉山銀行",
-      "cashBuy": 0.2025,
+      "name": "台新銀行",
+      "cashBuy": 0.2015,
       "cashSell": 0.2095,
       "spotBuy": 0.2035,
-      "spotSell": 0.2075,
-      "updateTime": "16:00",
-      "feeNote": "每筆NT$100 ATM免收"
+      "spotSell": 0.207,
+      "updateTime": "00:56",
+      "feeNote": "有賬戶免手續費"
     },
     {
       "name": "合作金庫",
@@ -287,8 +260,35 @@
       "cashSell": 0.2102,
       "spotBuy": 0.2027,
       "spotSell": 0.2087,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "每筆NT$100,有開戶免收"
+    },
+    {
+      "name": "臺灣企銀",
+      "cashBuy": 0.201,
+      "cashSell": 0.209,
+      "spotBuy": 0.203,
+      "spotSell": 0.207,
+      "updateTime": "00:56",
+      "feeNote": "總額0.7%,最低NT$100"
+    },
+    {
+      "name": "台新Richart",
+      "cashBuy": null,
+      "cashSell": null,
+      "spotBuy": 0.2042,
+      "spotSell": 0.2063,
+      "updateTime": "00:56",
+      "feeNote": "每筆NT$100"
+    },
+    {
+      "name": "玉山銀行",
+      "cashBuy": 0.2025,
+      "cashSell": 0.2095,
+      "spotBuy": 0.2035,
+      "spotSell": 0.2075,
+      "updateTime": "00:56",
+      "feeNote": "每筆NT$100 ATM免收"
     },
     {
       "name": "安泰銀行",
@@ -296,7 +296,7 @@
       "cashSell": 0.2085,
       "spotBuy": 0.203,
       "spotSell": 0.207,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "非本行每筆NT100"
     },
     {
@@ -305,7 +305,7 @@
       "cashSell": 0.2092,
       "spotBuy": 0.2034,
       "spotSell": 0.2074,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "最低NT$100"
     },
     {
@@ -314,7 +314,7 @@
       "cashSell": 0.21,
       "spotBuy": 0.2032,
       "spotSell": 0.2072,
-      "updateTime": "16:00",
+      "updateTime": "00:56",
       "feeNote": "總額0.6%"
     }
   ],
